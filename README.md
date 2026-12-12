@@ -1,6 +1,6 @@
 # LICENSEまとめ ― 生成AIの時代だから
 
-![おさえておきたい3つの権利](image/three-rights.png)
+![おさえておきたい3つの権利](image/three-rights.jpg)
 
 一般社団法人街と暮らし環境再生機構（TERS）が、会員向けに配信している資料です。
 
