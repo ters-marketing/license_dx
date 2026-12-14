@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LICENSE まとめ｜特許権・著作権・OSS ― 業務ツールをつくる前に知っておくべきこと</title>
+<style>
+:root{--ink:#222;--muted:#777;--line:#e6e6e6;--accent:#1f6e6a}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:#fff;color:var(--ink);font-family:"Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic","YuGothic",Meiryo,sans-serif;font-size:17px;line-height:1.95;letter-spacing:.02em;-webkit-font-smoothing:antialiased}
+main{max-width:840px;margin:0 auto;padding:48px 20px 96px}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.part{padding:72px 0;border-top:1px solid var(--line)}
+.part.intro{padding-top:0;border-top:0}
+.part.last{padding-bottom:0}
+.part-head{margin-bottom:8px}
+.part-no{display:block;font-size:14px;font-weight:700;letter-spacing:.18em;color:var(--accent)}
+h2{margin:4px 0 0;font-size:26px;line-height:1.5;font-weight:700}
+h3{margin:44px 0 0;padding-left:14px;border-left:4px solid var(--accent);font-size:20px;line-height:1.6;font-weight:700}
+p{margin:20px 0 0}
+h3+p,h3+ul{margin-top:16px}
+ul{margin:20px 0 0;padding-left:1.4em}
+li{margin:6px 0}
+li::marker{color:var(--accent)}
+figure{margin:32px 0}
+figure img{display:block;width:100%;height:auto;border-radius:6px;border:1px solid var(--line)}
+.part.intro figure{margin-top:0}
+.part-head+figure{margin-top:24px}
+.js .reveal{opacity:0;transform:translateY(12px);transition:opacity .6s ease,transform .6s ease}
+.js .reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.js .reveal{opacity:1;transform:none;transition:none}}
+@media (max-width:600px){
+  body{font-size:16px}
+  main{padding:28px 16px 64px}
+  .part{padding:48px 0}
+  h2{font-size:22px}
+  h3{font-size:18px;margin-top:36px}
+}
+</style>
+</head>
+<body>
+  <main>
+    <h1 class="sr-only">LICENSE まとめ　特許権・著作権・OSS ― 業務ツールをつくる前に知っておくべきこと</h1>
+    <section class="part intro">
+      <figure>
+        <a href="image/1.jpg" target="_blank" rel="noopener"><img src="image/1.jpg" alt="LICENSE まとめ　特許権・著作権・OSS ― 業務ツールをつくる前に知っておくべきこと（TERS 営業企画）" width="2001" height="1125"></a>
+      </figure>
+      <p>生成AIの普及、モデル性能の向上に伴い、ワークフロー自動化や各種業務ツールの作成をしておられる企業様も増えていることと存じます。</p>
+      <p>TERS営業企画 友添におきましても、生成AIの活用法として、外部仕上げの数量積算業務に活用できないかと検討しておりましたが、生成AIの活用にあっては、ライセンスに抵触する可能性があることを知っておくべきと感じております。</p>
+      <p>実際、色々なメーカー様や企業様が「積算業務への生成AIの活用」といったウェビナー開催の案内やサービスの告知を目にすることが多いのですが、同時に、実は生成AIを用いた業務DXに関する特許も存在しているからです。</p>
+      <p>知らずに業務ツールとして使っているだけでも特許権侵害となり得ます。</p>
+      <figure>
+        <a href="image/1-2.jpg" target="_blank" rel="noopener"><img src="image/1-2.jpg" alt="なぜ今ライセンスを知るべきか？" width="2001" height="1125"></a>
+      </figure>
+      <p>リスクに巻き込まれないためにも最低限知っておくべきことを簡単にまとめましたので共有させていただきます。</p>
+    </section>
+    <section class="part">
+      <div class="part-head"><span class="part-no">01</span><h2>特許権</h2></div>
+      <figure>
+        <a href="image/2.jpg" target="_blank" rel="noopener"><img src="image/2.jpg" alt="特許権：独占的かつ排他的な権利と、その2つの例外（公知技術・先使用権者）" width="2001" height="1125" loading="lazy"></a>
+      </figure>
+      <p>新規の高度な発明をした者に対し、国（特許庁）が与える独占的かつ排他的な権利。<br>
+        特許権のある技術は特許権を有する者しか使えない。<br>
+        ※特許権者が第三者に使用権を付与した場合や後記の先使用権者は除く。</p>
+      <h3>公知技術</h3>
+      <p>公知の技術は特許になり得ません。特許はまだ世の中にない新規の発明に付与されるからです。</p>
+      <p>たとえばAさんがある技術を考案し、それを自身のHP上で発表したとします。この時点でその技術は公知技術となります。ただこれだけでは特許ではありません。</p>
+      <p>その後、そのHPの存在を知らないB社が同じ技術を特許出願したとしても審査で拒絶されます。新規の高度な技術ではなく既に公知の技術だからです。</p>
+      <p>ちなみにこの場合、この公知技術は公知な技術なだけで特許は生じていないので誰でも使えます。とはいってもソフトウェアの場合は著作権も発生しますので、逆に著作権侵害に該当することとなりえますので注意が必要です。</p>
+      <h3>公表してしまったら</h3>
+      <p>先ほど「公知技術は誰でも使える」と書きましたが、では公知になった技術は誰のものなのでしょうか。答えは「誰のものでもない」です。公開した瞬間に、誰でも自由に使える領域へ出ていき、あとから誰かが囲い込むことはできなくなります。</p>
+      <p>見落とされがちなのは、公開した本人であっても特許が取れなくなる、という点です。公知である以上は新規の発明とはいえませんから、自分で出願しても拒絶されます。先に世に出したことが、そのまま自分の出願を潰してしまうわけです。</p>
+      <p>なお、うっかり公表してしまった場合の救済措置もあります。新規性喪失の例外（特許法30条）といって、公表から1年以内に出願すれば、その公表はなかったものとして扱われます。ただし出願の際に所定の手続が必要ですし、その1年の間に他社が先に出願してしまえば救済されません。</p>
+      <p>つまり、権利の帰属を社内で整理しておくことも大切ですが、それ以前に「公表の管理」が効いてきます。規程を整えていても、先に公表してしまえば守る対象そのものが消えてしまうからです。社外への発信や公開の前に、特許になり得るものが含まれていないかを確認する。この順番が大切です。</p>
+      <h3>先使用権者</h3>
+      <p>特許権は独占的排他的権利ですが、特許権が生じていても例外的に使用を認められるケースがあります。それは先使用権者です。</p>
+      <p>さきほどのAさんが開発した技術を公知技術化せずに、自身の業務だけで使用していたとします。この場合は公知はされていないので公知技術にあたりません。</p>
+      <p>その後、B社が同じ技術を特許出願・審査を経て登録を認められたとします。</p>
+      <p>しかしこの場合、要件を満たせばAさんは先使用権者に該当し、実施している発明および事業の目的の範囲内で、その後も使用を続けることができます。先使用権は、他社の出願に係る発明の内容を知らずに自ら発明し、その出願の時点ですでに事業を行っている、または事業の準備をしている場合に認められるものです（特許法79条）。<br>
+        特許権は複雑な問題もありますので、自身で判断せず専門家に相談するのが賢明です。</p>
+    </section>
+    <section class="part">
+      <div class="part-head"><span class="part-no">02</span><h2>著作権</h2></div>
+      <figure>
+        <a href="image/3.jpg" target="_blank" rel="noopener"><img src="image/3.jpg" alt="著作権：創作した瞬間に自然発生する権利。手続きも、例外も、特許権とは違う" width="2001" height="1125" loading="lazy"></a>
+      </figure>
+      <p>次に著作権ですが、著作権は文章・音楽・画像・プログラムなどの「創作的な表現」が保護の対象であって、創作した瞬間に自然発生する独占的排他的権利（コピーライト）です。</p>
+      <p>特許権と違い、出願・審査・登録という手続きは不要であり、創作物が生まれた瞬間から自然発生します。</p>
+      <p>ですので著作権には、特許のような公知技術や先使用権のようなものはありません。</p>
+      <p>なお、同じ独占的排他的権利でも、特許権と著作権では及ぶ範囲が違います。特許庁の整理では、特許権などは客観的内容を同じくするものに対して排他的に支配できる「絶対的独占権」、著作権などは他人が独自に創作したものには及ばない「相対的独占権」とされています。つまり著作権は、他人が偶然まったく同じ表現にたどり着いた場合には及びません。</p>
+      <p>また、著作権はコピーライトです。つまり原則として著作権者が認めた者のみが使用を許される独占的排他的権利となります。ただし、引用（著作権法32条）や私的使用のための複製（同30条）など、法律が定める例外もあります。</p>
+      <p>著作権の例としては、言うまでもないこととは思いますが、今まさしく読んで頂いているTERSメルマガはTERSに著作権があります。また、TERS会員向け配布技術資料もTERSの著作物です。</p>
+      <p>このような著作物は、基本的にはTERSにのみ著作権がありますが、TERSが特に限って許可した使い方がある場合、その行為についてのみが許され、特段の限った許可がない使用方法は原則としてＮＧです（引用など法律が定める例外を除きます）。これが「コピーライト」という考え方です。</p>
+    </section>
+    <section class="part">
+      <div class="part-head"><span class="part-no">03</span><h2>特許権と著作権の帰属</h2></div>
+      <figure>
+        <a href="image/4.jpg" target="_blank" rel="noopener"><img src="image/4.jpg" alt="特許権と著作権の帰属：業務のなかで生まれた著作物や発明は、誰のものになるのか" width="2001" height="1125" loading="lazy"></a>
+      </figure>
+      <p>業務のなかで生まれた著作物や発明は、誰のものになるのでしょうか。実は著作権と特許権とで、扱いが異なります。</p>
+      <h3>業務で作成した著作物は誰のものか</h3>
+      <p>著作権には「職務著作（法人著作）」という考え方があります（著作権法15条）。次の要件を満たすと、従業員から譲渡を受けるのではなく、はじめから法人が著作者になります。</p>
+      <ul>
+        <li>法人等の発意に基づくこと</li>
+        <li>業務に従事する者が職務上作成したこと</li>
+        <li>法人等が自己の著作名義で公表すること</li>
+        <li>契約や勤務規則等に別段の定めがないこと</li>
+      </ul>
+      <p>なお、プログラムの著作物には特則があり、3番目の「法人名義での公表」は要件から外れます（同15条2項）。個人名で公開していても、職務上作成したものであれば法人著作になります。</p>
+      <p>4番目の要件のとおり、社内規程に別段の定めがある場合は、そちらが優先します。</p>
+      <h3>特許権の場合は扱いが違う</h3>
+      <p>一方、特許は発明者主義です。特許を受ける権利は、まず発明した本人に発生します。従業員が職務上おこなった発明（職務発明）でも同じで、会社のものにするには、契約や勤務規則であらかじめ定めておく必要があります（特許法35条）。</p>
+      <p>定めがない場合でも、会社にはその発明を使う権利（通常実施権）が法律上与えられます。契約も許諾も要らずに当然に発生するので「法定通常実施権」と呼ばれます。使用料を払う必要もありません。</p>
+      <p>ただしこれは「使える」だけの権利です。通常実施権には独占性・排他性がありませんので、競合他社が同じ技術を使っていても、差止請求や損害賠償請求はできません。それができるのは特許権者だけです。</p>
+      <p>一方で、その特許権が第三者に譲渡されたとしても、会社は使い続けることができます。当然対抗制度（特許法99条）といって、登録をしていなくても譲受人に対抗できるしくみがあるためです。退職した従業員が特許を手放しても、自社の業務は止まりません。</p>
+      <p>つまり「使える」ことと「独占できる」ことは別です。他社を排除したい、ライセンス収入を得たい、知財として外部に示したい。そう考えるのであれば通常実施権では足りず、特許を受ける権利そのものを会社に寄せる定めが必要になります。</p>
+      <p>また、会社が特許を受ける権利を取得した場合、従業員には相当の利益を受ける権利が生じます（特許法35条4項）。著作権の職務著作には、このような規定はありません。</p>
+      <p>公知になったときの扱いも違います。特許は公知になると取れなくなりますが、著作権は公開しても存続します。別の制度だからです。公開済みのコードにもライセンスを付ける意味があるのは、このためです。</p>
+      <p>実際に権利の帰属が問題になる場面では、就業規則の知的財産条項を確認したうえで、専門家にご相談ください。</p>
+    </section>
+    <section class="part">
+      <div class="part-head"><span class="part-no">04</span><h2>ライセンス</h2></div>
+      <figure>
+        <a href="image/5.jpg" target="_blank" rel="noopener"><img src="image/5.jpg" alt="ライセンス：権利者が第三者に使用を認める契約。無償・OSSも「条件付きの許諾」" width="2001" height="1125" loading="lazy"></a>
+      </figure>
+      <p>CRITIRもそうですが、ソフトウェアを買ったりした際に使用許諾などが記載されていることがあります。一般的にライセンスと呼ばれ、使用許諾権のことです。</p>
+      <p>特許権も著作権も、どちらも発明や創作をした本人のみの独占的権利ですが、特許権者や著作権者が第三者に使用許諾を与えれば、第三者に使用権が発生します。商用化したい場合にはライセンス化して契約相手方に対価の代わりに使用権を与える契約です。</p>
+      <h3>無償のライセンスとOSS</h3>
+      <p>世の中には無償で配布されたり公開されているソフトウェアも数多くあります。有償のソフトウェアに使用許諾が付くのは当然ですが、無償のものにも必ずライセンスがあり、条件が付いています。</p>
+      <p>ソフトウェアの分野に多いですが、特にOSS（オープンソースソフトウェア）という概念を知っている方もおられるかもしれません。</p>
+      <p>たとえば企業ホームページを立ち上げた際にワードプレスを使っている方もおられるかもしれませんが、あれはOSSです。</p>
+      <p>ワードプレスは無償で公開されており、誰でも自由に使うことが可能です。</p>
+      <p>とはいってもGPLライセンスという使用許諾が与えられているのであって、コードの著作権は開発に携わった各貢献者に帰属します。なお、ワードプレス財団が保有・管理しているのは「WordPress」の名称やロゴの商標です。</p>
+      <p>GPLライセンスは商用利用も可能です。ただし「フリー」といっても制限がないわけではありません。改変して再配布する場合には、ソースコードの公開と、同じGPLライセンスでの配布が求められます。</p>
+      <p>ご注意いただきたいのは、ワードプレスの場合「テーマ」が選べますよね。このテーマも、ワードプレス公式テーマは本体同様にGPLライセンスです。</p>
+      <p>しかし、GPLライセンスは有償で販売することを禁じていませんので、有償ライセンスで販売されているテーマもあります。気を付けましょう。</p>
+      <p>その他のOSSライセンスとしては、MITライセンスなどがあります。</p>
+      <p>なお、OSSは「無償」という意味ではありません。ソースコードが公開され、商用利用も含めて誰でも自由に使える代わりに、ライセンスの条件に従う、という考え方です。GPLやMITなど種類があり、条件の厳しさはそれぞれ違います。</p>
+    </section>
+    <section class="part last">
+      <div class="part-head"><span class="part-no">05</span><h2>まとめ</h2></div>
+      <figure>
+        <a href="image/6.jpg" target="_blank" rel="noopener"><img src="image/6.jpg" alt="まとめ：特許権・著作権・ライセンスの要点" width="2001" height="1125" loading="lazy"></a>
+      </figure>
+      <p>ライセンスについて学ぶ事で、リスク回避や知財につながり得ます。<br>
+        ご活用ください。</p>
+    </section>
+  </main>
+<script>
+document.documentElement.classList.add('js');
+(function(){
+  var els=document.querySelectorAll('.part');
+  els.forEach(function(e){e.classList.add('reveal')});
+  if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in')});return}
+  var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}})},{rootMargin:'0px 0px -8% 0px',threshold:0.01});
+  els.forEach(function(e){io.observe(e)});
+})();
+</script>
+</body>
+</html>
